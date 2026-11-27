@@ -2,9 +2,9 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LankaRide - Srin Lankan Bus Booking</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LankanRide – Sri Lankan Bus Booking</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
@@ -12,10 +12,9 @@
 </head>
 
 <body>
-
     <header class="nav">
         <div class="wrap nav-row">
-            <a href="#" class="brand" data-go="home"> LankaRide</a>
+            <a href="#" class="brand" data-go="home">🚌 LankanRide</a>
             <nav id="menu" class="menu" aria-label="Main">
                 <a href="#" data-go="home">Home</a>
                 <a href="#" data-go="search">Search Buses</a>
@@ -23,11 +22,9 @@
                 <a href="#" data-go="home" data-scroll="about">About Us</a>
                 <a href="#" data-go="home" data-scroll="contact">Contact Us</a>
             </nav>
-
-            <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode"> </button>
+            <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
             <button class="btn small" id="authBtn">Login / Register</button>
-            <button class="icon-btn burger" id="burger" aria-label="Menu" aria- expanded="false">☰</button>
-
+            <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
         </div>
     </header>
 
@@ -51,14 +48,12 @@
                     </form>
                 </div>
             </div>
-
             <div class="wrap stats">
                 <div><b data-count="250">0</b><span>Routes</span></div>
                 <div><b data-count="1200000">0</b><span>Happy travellers</span></div>
                 <div><b data-count="90">0</b><span>Operators</span></div>
                 <div><b data-count="48">0</b><span>Rating ÷ 10</span></div>
             </div>
-
             <section class="wrap sec">
                 <h2>Popular routes</h2>
                 <div class="grid" id="routes"></div>
@@ -73,45 +68,40 @@
                 <h2>Why choose us</h2>
                 <div class="grid">
                     <article class="card">
-                        <h3> Instant e-tickets</h3>
-                        <p>Book in minutes and print or
-                            save your ticket.</p>
+                        <h3>🎟️ Instant e-tickets</h3>
+                        <p>Book in minutes and print or save your ticket.</p>
                     </article>
                     <article class="card">
-                        <h3> Choose your seat</h3>
-                        <p>See the real layout,
-                            including ladies-only seats.</p>
+                        <h3>💺 Choose your seat</h3>
+                        <p>See the real layout, including ladies-only seats.</p>
                     </article>
                     <article class="card">
-                        <h3> Clear pricing</h3>
-                        <p>Every fare is shown in LKR
-                            before you pay.</p>
+                        <h3>💸 Clear pricing</h3>
+                        <p>Every fare is shown in LKR before you pay.</p>
                     </article>
                     <article class="card">
-                        <h3> Easy cancellations</h3>
+                        <h3>🛟 Easy cancellations</h3>
                         <p>Cancel eligible bookings from My Bookings.</p>
                     </article>
-
                 </div>
             </section>
             <section class="band">
                 <div class="wrap sec">
                     <h2>What travellers say</h2>
                     <div class="grid">
-                        <blockquote class="card">“Booked Colombo to Ella in two minutes and got the
-                            window seat I wanted.” <cite>Nadeesha, Kandy</cite></blockquote>
-                        <blockquote class="card">“The seat map made it easy to sit together with my
-                            family.” <cite>Ravindran, Jaffna</cite></blockquote>
-                        <blockquote class="card">“Clean ticket, on-time bus. I use Voyago for every trip
-                            home.” <cite>Hasini, Galle</cite></blockquote>
+                        <blockquote class="card">“Booked Colombo to Ella in two minutes and got the window seat I
+                            wanted.” <cite>Nadeesha, Kandy</cite></blockquote>
+                        <blockquote class="card">“The seat map made it easy to sit together with my family.”
+                            <cite>Ravindran, Jaffna</cite></blockquote>
+                        <blockquote class="card">“Clean ticket, on-time bus. I use Voyago for every trip home.”
+                            <cite>Hasini, Galle</cite></blockquote>
                     </div>
                 </div>
             </section>
             <section class="wrap sec" id="about">
                 <h2>About Us</h2>
-                <p class="lead">Voyago is
-                    a demo travel brand that connects passengers with coach operators across Sri Lanka.
-                    Compare fares, choose seats and keep every booking in one place.</p>
+                <p class="lead">Voyago is a demo travel brand that connects passengers with coach operators across Sri
+                    Lanka. Compare fares, choose seats and keep every booking in one place.</p>
             </section>
             <section class="band" id="contact">
                 <div class="wrap sec">
@@ -129,8 +119,7 @@
             </section>
         </section>
 
-        <!-- 2-3. result -->
-
+        <!-- reslt -->
         <section class="view" id="v-search" hidden>
             <div class="page-head">
                 <div class="wrap">
@@ -144,31 +133,195 @@
                             type="range" id="fPrice"></div>
                     <div class="field"><label for="fTime">Departure time</label><select id="fTime">
                             <option value="">Any time</option>
-                            <option value="m">Morning (05–
-                                12)</option>
+                            <option value="m">Morning (05–12)</option>
                             <option value="a">Afternoon (12–17)</option>
-                            <option value="e">Evening
-                                (17–21)</option>
+                            <option value="e">Evening (17–21)</option>
                             <option value="n">Night (21–05)</option>
                         </select></div>
                     <div class="field"><label for="fType">Bus type</label><select id="fType">
                             <option value="">All types</option>
                             <option>Luxury</option>
-                            <option>Semi-
-                                Luxury</option>
+                            <option>Semi-Luxury</option>
                             <option>Normal</option>
                         </select></div>
                     <div class="field"><label for="fSort">Sort by</label><select id="fSort">
                             <option value="price">Lowest price</option>
-                            <option value="time">Earliest
-                                departure</option>
+                            <option value="time">Earliest departure</option>
                         </select></div>
                 </aside>
                 <div id="busList" aria-live="polite"></div>
             </div>
         </section>
 
+        <!-- seat -->
+        <section class="view" id="v-seats" hidden>
+            <div class="page-head">
+                <div class="wrap">
+                    <h2>Select your seats</h2>
+                    <p id="seatSub"></p>
+                </div>
+            </div>
+            <div class="wrap layout rev">
+                <div class="card">
+                    <div class="deck">
+                        <div class="driver">🧑‍✈️ Driver</div>
+                        <div id="seatMap"></div>
+                    </div>
+                    <ul class="legend">
+                        <li><i class="k avail"></i>Available</li>
+                        <li><i class="k sel"></i>Selected</li>
+                        <li><i class="k booked"></i>Booked</li>
+                        <li><i class="k ladies"></i>Ladies only</li>
+                    </ul>
+                </div>
+                <aside class="card summary">
+                    <h3>Your selection</h3>
+                    <dl id="seatSum"></dl>
+                    <p class="total" id="seatTotal"></p>
+                    <button class="btn big" id="toPassenger" disabled>Continue</button><button class="btn ghost"
+                        data-go="search">Back to buses</button>
+                </aside>
+            </div>
+        </section>
 
+        <!-- PASSENGER -->
+        <section class="view" id="v-passenger" hidden>
+            <div class="page-head">
+                <div class="wrap">
+                    <h2>Passenger details</h2>
+                </div>
+            </div>
+            <div class="wrap">
+                <form class="card form" id="paxForm" novalidate>
+                    <div class="field"><label for="pn">Full name</label><input id="pn" autocomplete="name"><span
+                            class="err" data-err="pn"></span></div>
+                    <div class="field"><label for="pid">NIC / Passport number</label><input id="pid"><span class="err"
+                            data-err="pid"></span></div>
+                    <div class="field"><label for="pp">Phone number</label><input id="pp" inputmode="tel"
+                            placeholder="0771234567"><span class="err" data-err="pp"></span></div>
+                    <div class="field"><label for="pe">Email address</label><input id="pe" type="email"
+                            autocomplete="email"><span class="err" data-err="pe"></span></div>
+                    <div class="field"><label for="ps">Selected seats</label><input id="ps" readonly></div>
+                    <button class="btn big">Continue to payment</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- summery and payment -->
+        <section class="view" id="v-checkout" hidden>
+            <div class="page-head">
+                <div class="wrap">
+                    <h2>Booking summary &amp; payment</h2>
+                </div>
+            </div>
+            <div class="wrap layout rev">
+                <form class="card form" id="payForm" novalidate>
+                    <p class="note">Demo payment: no money moves. A real gateway must be called from your own server at
+                        <code>PAYMENT_ENDPOINT</code> (see script.js).</p>
+                    <fieldset class="methods">
+                        <legend>Payment method</legend>
+                        <label><input type="radio" name="method" value="card" checked> Credit / Debit card</label>
+                        <label><input type="radio" name="method" value="bank"> Bank transfer</label>
+                        <label><input type="radio" name="method" value="cash"> Cash at counter</label>
+                    </fieldset>
+                    <div class="panel" data-panel="card">
+                        <div class="field"><label for="cardNo">Card number (demo)</label><input id="cardNo"
+                                inputmode="numeric" autocomplete="off" placeholder="4242 4242 4242 4242"><span
+                                class="err" data-err="cardNo"></span></div>
+                        <div class="two">
+                            <div class="field"><label for="cardExp">Expiry</label><input id="cardExp" autocomplete="off"
+                                    placeholder="MM/YY"><span class="err" data-err="cardExp"></span></div>
+                            <div class="field"><label for="cardCvv">CVV</label><input id="cardCvv" type="password"
+                                    inputmode="numeric" autocomplete="off"><span class="err" data-err="cardCvv"></span>
+                            </div>
+                        </div>
+                        <p class="hint">Card details are checked in memory and wiped. They are never saved.</p>
+                    </div>
+                    <div class="panel" data-panel="bank" hidden>
+                        <p class="note">Demo account: Voyago Travels (Pvt) Ltd · 000-000-0000. Your booking stays
+                            <b>Pending</b> until payment is confirmed.</p>
+                    </div>
+                    <div class="panel" data-panel="cash" hidden>
+                        <p class="note">Pay at the Voyago counter within 24 hours. Your booking stays <b>Pending</b>
+                            until then.</p>
+                    </div>
+                    <p class="err" id="payErr" role="alert"></p>
+                    <button class="btn big" id="payBtn">Confirm &amp; pay</button>
+                </form>
+                <aside class="card summary">
+                    <h3>Trip summary</h3>
+                    <dl id="paySum"></dl>
+                    <p class="total" id="payTotal"></p>
+                </aside>
+            </div>
+        </section>
+
+        <!--conformation -->
+        <section class="view" id="v-confirm" hidden>
+            <div class="page-head no-print">
+                <div class="wrap">
+                    <h2>Booking confirmed 🎉</h2>
+                </div>
+            </div>
+            <div class="wrap">
+                <div id="ticketBox"></div>
+                <div class="actions no-print"><button class="btn" id="printBtn">Print ticket</button><button
+                        class="btn ghost" id="dlBtn">Download ticket</button><button class="btn ghost"
+                        data-go="bookings">My bookings</button></div>
+            </div>
+        </section>
+
+        <!-- my bookings -->
+        <section class="view" id="v-bookings" hidden>
+            <div class="page-head">
+                <div class="wrap">
+                    <h2>My bookings</h2>
+                </div>
+            </div>
+            <div class="wrap sec">
+                <div class="field find"><label for="refSearch">Search by booking reference</label><input id="refSearch"
+                        placeholder="VYG-XXXXXX"></div>
+                <div id="bookingList"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <b>🚌 Voyago</b>
+            <p>Demo project. No real tickets or payments.</p>
+            <p><a href="#" data-go="home">Home</a> · <a href="#" data-go="bookings">My Bookings</a> · <a href="#"
+                    data-go="home" data-scroll="contact">Contact</a> · <a href="https://facebook.com"
+                    rel="noopener">Facebook</a> · <a href="https://instagram.com" rel="noopener">Instagram</a> · <a
+                    href="https://x.com" rel="noopener">X</a></p>
+        </div>
+    </footer>
+
+    <dialog id="authDlg">
+        <button class="icon-btn close" data-close aria-label="Close">✕</button>
+        <div class="tabs"><button class="tab on" data-tab="login">Login</button><button class="tab"
+                data-tab="register">Register</button></div>
+        <form class="form" id="loginForm" novalidate>
+            <div class="field"><label for="le">Email</label><input id="le" type="email"><span class="err"
+                    data-err="le"></span></div>
+            <div class="field"><label for="lp">Password</label><input id="lp" type="password"><span class="err"
+                    data-err="lp"></span></div><button class="btn">Login</button>
+        </form>
+        <form class="form" id="regForm" hidden novalidate>
+            <div class="field"><label for="rn">Full name</label><input id="rn"><span class="err" data-err="rn"></span>
+            </div>
+            <div class="field"><label for="re">Email</label><input id="re" type="email"><span class="err"
+                    data-err="re"></span></div>
+            <div class="field"><label for="rp">Password (8+ characters)</label><input id="rp" type="password"><span
+                    class="err" data-err="rp"></span></div><button class="btn">Create account</button>
+        </form>
+        <p class="hint">Demo only: the password is checked but never stored.</p>
+    </dialog>
+    <dialog id="detailDlg"><button class="icon-btn close" data-close aria-label="Close">✕</button>
+        <div id="detailBody"></div>
+    </dialog>
+    <div class="toasts" id="toasts" role="status"></div>
+    <script src="script.js"></script>
 </body>
 
 </html>
