@@ -129,6 +129,45 @@
             </section>
         </section>
 
+        <!-- 2-3. result -->
+
+        <section class="view" id="v-search" hidden>
+            <div class="page-head">
+                <div class="wrap">
+                    <h2 id="resTitle">Available buses</h2>
+                    <p id="resSub"></p>
+                </div>
+            </div>
+            <div class="wrap layout">
+                <aside class="card filters">
+                    <div class="field"><label for="fPrice">Max price: <span id="fPriceVal"></span></label><input
+                            type="range" id="fPrice"></div>
+                    <div class="field"><label for="fTime">Departure time</label><select id="fTime">
+                            <option value="">Any time</option>
+                            <option value="m">Morning (05–
+                                12)</option>
+                            <option value="a">Afternoon (12–17)</option>
+                            <option value="e">Evening
+                                (17–21)</option>
+                            <option value="n">Night (21–05)</option>
+                        </select></div>
+                    <div class="field"><label for="fType">Bus type</label><select id="fType">
+                            <option value="">All types</option>
+                            <option>Luxury</option>
+                            <option>Semi-
+                                Luxury</option>
+                            <option>Normal</option>
+                        </select></div>
+                    <div class="field"><label for="fSort">Sort by</label><select id="fSort">
+                            <option value="price">Lowest price</option>
+                            <option value="time">Earliest
+                                departure</option>
+                        </select></div>
+                </aside>
+                <div id="busList" aria-live="polite"></div>
+            </div>
+        </section>
+
 
 </body>
 
