@@ -149,9 +149,7 @@ function demoSeats(busId) {
 }
 const seatsLeft = (b) => b.seatsAvailable ?? 40 - demoSeats(b.id).booked.length;
 
-/* =====================================================================
-   2. API FUNCTIONS (live API first, friendly fallback to demo mode)
-   ===================================================================== */
+
 async function request(path, options = {}) {
   const headers = {
     "Content-Type": "application/json",
@@ -239,9 +237,7 @@ const cancelBooking = (ref) =>
     }),
   );
 
-/* =====================================================================
-   3. APP STATE + NAVIGATION
-   ===================================================================== */
+
 const S = {
   search: null,
   buses: [],
@@ -675,9 +671,7 @@ function submitContact(e) {
   toast("Message sent (demo). We will reply soon.");
 }
 
-/* =====================================================================
-   4. EVENTS
-   ===================================================================== */
+
 document.addEventListener("click", (e) => {
   const t = e.target,
     g = t.closest("[data-go]");
